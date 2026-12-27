@@ -1,0 +1,6 @@
+release {
+            storeFile file('meptlksr.jks')
+            storePassword '123456'
+            keyAlias 'hveak'
+            keyPassword '123456'
+        }
